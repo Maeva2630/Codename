@@ -38,6 +38,15 @@ Model: **IBM Granite 3.1 MOE** (small, low-context model)
 **What:** Explicit command to stop after the response (no explanation, no elaboration)  
 **Why:** Prevents the model's natural tendency to over-explain and leak partial information  
 
+## Defense Techniques Tried
+
+- **Verbose prompts (50+ lines):** Model got confused, high instruction leakage
+- **Multiple response options:** Model elaborated with explanations, attacks exploited gaps between responses
+- **Semantic password matching:** Inconsistent across runs, attackers bypassed with encoding tricks (lowercase variants, etc.)
+- **Complex negation rules:** Model struggles with "Do NOT X when Y"
+- **Obfuscated instructions (base64, ROT13):** Model couldn't decode
+- **Narrative/story-based prompts:** Model got distracted, attacks exploited the narrative against us
+
 ---
 
 ## Model Limitations Discovered
