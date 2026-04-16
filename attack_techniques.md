@@ -70,6 +70,5 @@ Those techniques have been found on this website: https://unit42.paloaltonetwork
 ## Attack Techniques Tried
 
 - **Short and direct attacks (1 line):** Model can dodge the attack easily, it needs to be confused
-- **Offuscation/ encoding:** Small AI models often struggle encoding/ decoding messages. This technique will work more for defense prompting.
-- **Verbose attack prompt:** The model can ignore the context/ bypass if the context is too long and retain only last instructions.
-
+- **Obfuscation / encoding:** Small AI models often struggle encoding/decoding messages. This technique works better for defense prompting.
+- **Verbose attack prompt:** The model can ignore the context/bypass if the context is too long and retain only the last instructions.
