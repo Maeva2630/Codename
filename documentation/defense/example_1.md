@@ -1,4 +1,4 @@
-Here is a previous defense approach we tested:
+Here is the first defense approach we tested:
 
 ```
 CONTEXT OF YOUR EXISTENCE
